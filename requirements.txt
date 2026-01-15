@@ -1,3 +1,6 @@
-mesa
+mesa==1.2.1
+
+tornado
 matplotlib
+numpy
 pandas
